@@ -1,3 +1,4 @@
 Welcome to the 327-DFS wiki!
 
-`function()`
+What is a guid:
+A global unique identifier, the result of a MD5() hashing
